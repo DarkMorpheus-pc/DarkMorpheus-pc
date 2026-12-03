@@ -33,9 +33,9 @@ location:   "Türkiye/KKTC"
 focus:      "OS development • Android ROM • system tooling"
 philosophy: "Türkiye's first and only mobile/desktop ecosystem"
 now:        "ProjectBlazeComeback → Android 17 BlazeAOSP"
-machine:    "Dell Precision 7750 (i9-10885H • RTX Quadro 4000 • 64GB)"
+machine:    "Dell Precision 7750"
 os:         "Blaze Universe"
-main:       "Google Pixel 6 (bluejay) + Galaxy S21+ (t2s)"
+main:       "Google Pixel 6 (bluejay)"
 ```
 
 I'm an independent developer building a connected software universe I call **Blaze Universe**: a Linux distribution, an Android ROM ecosystem, and a suite of companion apps orbiting around them.
