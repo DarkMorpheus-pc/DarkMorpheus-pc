@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=800&color=FF6A00&center=true&vCenter=true&width=600&lines=Morpheus+Studio;Blaze+Galaxy+Ecosystem;BlazeOS+%E2%80%A2+ProjectBlaze+%E2%80%A2+A17" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=800&color=FF6A00&center=true&vCenter=true&width=600&lines=Morpheus+Studio;Blaze+Universe+Ecosystem;BlazeOS+%E2%80%A2+ProjectBlaze+%E2%80%A2+A17" alt="Typing SVG" />
 
 <br>
 
@@ -35,7 +35,7 @@ philosophy: "Türkiye's first and only mobile/desktop ecosystem"
 now:        "ProjectBlazeComeback → Android 17 BlazeAOSP"
 machine:    "Dell Precision 7750"
 os:         "Blaze Universe"
-main:       "Google Pixel 6 (bluejay)"
+main:       "Google Pixel 6a (bluejay)"
 ```
 
 I'm an independent developer building a connected software universe I call **Blaze Universe**: a Linux distribution, an Android ROM ecosystem, and a suite of companion apps orbiting around them.
@@ -59,7 +59,7 @@ A custom Linux distribution built on Fedora and Debian. Low hardware requirement
 <td width="50%" valign="top">
 
 ### ProjectBlaze(BlazeAOSP)
-An AOSP-based Android ROM revival effort. Android 16/17 port, r0s device tree, and a GSI-first learning path.
+An AOSP-based Android ROM revival effort. Android 17 port, and a GSI-first learning path.
 
 `AOSP` `LineageOS 24` `Android 17` `GSI`
 
@@ -69,7 +69,7 @@ An AOSP-based Android ROM revival effort. Android 16/17 port, r0s device tree, a
 <td width="50%" valign="top">
 
 ### SolarUI
-Rust + Meterial 3 desktop.
+Niri + Rust + Meterial 3 desktop.
 
 `Rust` `Wgpu` `Meterial 3` `Wayland`
 
